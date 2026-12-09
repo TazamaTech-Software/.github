@@ -1,0 +1,8 @@
+# Template chooser for all repositories of the organisation
+# (applies to every repository that has no ISSUE_TEMPLATE folder of its own)
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Development Workflow
+    url: https://outline.tazamatech.com/doc/development-workflow-jvUScNswQh
+    about: How tickets, pull requests, reviews and merging work at TazamaTech (internal wiki)
+
